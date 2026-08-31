@@ -1,0 +1,45 @@
+{
+  "name": "aisentimentanalyzer-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AISentimentAnalyzer backend API — Reddit ingestion & sentiment pipeline",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/cli.ts",
+    "fetch:post": "tsx src/fetch-single-post.ts",
+    "ingest": "tsx src/cli.ts ingest",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.typecheck.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "start": "node dist/src/cli.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.10.0",
+    "pino": "^9.5.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@types/node": "^22.9.0",
+    "eslint": "^9.15.0",
+    "eslint-config-prettier": "^9.1.0",
+    "globals": "^15.12.0",
+    "mongodb-memory-server": "^10.1.0",
+    "pino-pretty": "^11.0.0",
+    "prettier": "^3.3.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.15.0",
+    "vitest": "^3.0.0"
+  }
+}
