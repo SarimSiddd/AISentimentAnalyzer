@@ -1,4 +1,5 @@
-import { pino, type Logger as PinoLogger } from 'pino';
+import pino from 'pino';
+import type { Logger as PinoLogger } from 'pino';
 
 /**
  * The slice of pino's API the application depends on. Kept minimal so tests
